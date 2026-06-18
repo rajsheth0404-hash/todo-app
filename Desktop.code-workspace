@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"name": "Desktop",
+			"path": "../Desktop"
+		},
+		{
+			"name": "javascript basics",
+			"path": "../Desktop/javascript basics"
+		},
+		{
+			"path": "../Desktop/projects"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../javascript basics"
+		}
+	],
+	"settings": {}
+}
